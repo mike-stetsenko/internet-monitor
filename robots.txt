@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://monitor.orbitlaneapps.com/sitemap.xml

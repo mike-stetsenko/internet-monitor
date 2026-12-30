@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b29">
+  <title>How we measure · Internet Monitor &amp; Outage Log</title>
+  <meta name="description" content="How the app checks your internet and calculates the readings in its reports.">
+  <link rel="canonical" href="https://monitor.orbitlaneapps.com/en/method/">
+  <link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/method/">
+  <link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/method/">
+  <link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/method/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How we measure · Internet Monitor &amp; Outage Log">
+  <meta property="og:description" content="How the app checks your internet and calculates the readings in its reports.">
+  <meta property="og:url" content="https://monitor.orbitlaneapps.com/en/method/">
+  <meta property="og:image" content="https://monitor.orbitlaneapps.com/assets/en/01-home-report.png">
+  <link rel="icon" href="../../assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><img width="40" height="40" src="../../assets/icon.png" alt=""><span>Internet Monitor &amp; Outage Log</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-guides" href="../index.html#guides">Guides</a>
+        <a class="nav-method" href="index.html">How we measure</a>
+        <div class="languages"><a href="../../method/index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true">EN</span></div>
+      </nav>
+    </div>
+  </header>
+  <main id="content"><article class="wrap article-shell method">
+    <a class="breadcrumb" href="../index.html"><span aria-hidden="true">←</span> Home</a>
+    <h1>How we measure</h1>
+    <p class="article-intro">How the app checks your internet and calculates the readings in its reports.</p>
+    <section><h2>Availability</h2><p>The app sends small HTTPS requests. Successful checks and outages form the timeline. The report accounts separately for missing checks and time away from the selected network.</p></section><section><h2>Speed</h2><p>The app downloads test data and calculates speed from the transfer time and data volume. High accuracy uses up to 8 MiB per measurement, with protocol overhead counted separately. Numeric estimates contribute to the mean and median. Lower bounds marked ≥ are reported separately.</p></section><section><h2>Latency and loss</h2><p>Latency is the median response time of successful requests. Jitter shows the typical deviation from that median. Request loss is the share of unsuccessful requests among determinate results.</p></section><section><h2>Routes</h2><p>When location recording is enabled, the app places readings on a map where coordinates are available. Readings without accurate coordinates remain in the report. Route colors show connection quality, and outage times are estimated at the chosen check interval.</p></section>
+    <a class="button blue" href="https://play.google.com/store/apps/details?id=com.orbitlaneapps.signaltrail&amp;hl=en&amp;referrer=utm_source%3Dinternet_monitor_website%26utm_medium%3Dwebsite%26utm_campaign%3Dmethod%26utm_content%3Den_bottom">Get it on Google Play <span aria-hidden="true">↗</span></a>
+  </article></main>
+  <footer>
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="../index.html"><img width="34" height="34" src="../../assets/icon.png" alt=""><span>Internet Monitor &amp; Outage Log</span></a><p>Monitor your internet at home, at work and on the go</p></div>
+      <div class="footer-links">
+        <a href="index.html">How we measure</a>
+        <a href="https://mike-stetsenko.github.io/internet-monitor-privacy/privacy.html">Privacy policy</a>
+        <a href="mailto:orbitlaneapps@gmail.com">Support</a>
+        <span>OrbitLaneApps</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

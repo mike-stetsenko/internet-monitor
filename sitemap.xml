@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/stability/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/stability/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/stability/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/stability/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/outage-report/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/outage-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/outage-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/outage-report/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/connection-alert/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/connection-alert/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/connection-alert/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/connection-alert/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/route-coverage/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/route-coverage/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/route-coverage/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/route-coverage/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/video-call/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/video-call/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/video-call/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/video-call/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/guides/overnight/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/overnight/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/overnight/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/overnight/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/method/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/method/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/method/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/method/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/stability/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/stability/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/stability/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/stability/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/outage-report/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/outage-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/outage-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/outage-report/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/connection-alert/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/connection-alert/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/connection-alert/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/connection-alert/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/route-coverage/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/route-coverage/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/route-coverage/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/route-coverage/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/video-call/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/video-call/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/video-call/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/video-call/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/guides/overnight/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/guides/overnight/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/guides/overnight/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/guides/overnight/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/method/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/method/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/method/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/method/" />
+  </url>
+</urlset>
