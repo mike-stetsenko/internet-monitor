@@ -49,6 +49,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/method/" />
   </url>
   <url>
+    <loc>https://monitor.orbitlaneapps.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/privacy/" />
+  </url>
+  <url>
     <loc>https://monitor.orbitlaneapps.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/" />
@@ -95,5 +101,11 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/method/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/method/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/method/" />
+  </url>
+  <url>
+    <loc>https://monitor.orbitlaneapps.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monitor.orbitlaneapps.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://monitor.orbitlaneapps.com/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monitor.orbitlaneapps.com/privacy/" />
   </url>
 </urlset>
